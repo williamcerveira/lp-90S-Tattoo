@@ -1,8 +1,15 @@
 {
-  "name": "vite-react-typescript-starter",
+  "name": "90s-tattoo",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
+  "description": "A modern, immersive website for a 90s-themed tattoo studio featuring smooth animations and a retro aesthetic",
+  "author": "William Freire",
+  "homepage": "https://90stattoo.netlify.app/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WilliamFreire19/90S-Tattoo"
+  },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
